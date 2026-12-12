@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="168" viewBox="0 0 820 168" role="img" aria-labelledby="t">
+<title id="t">108 commits in the past year across 13 repositories, 8 private. Languages: JavaScript 63%, TypeScript 17%, Python 15%, PowerShell 3%, Other 2%</title>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="0" y="34" font-size="26" fill="#59636e"><tspan fill="#1f2328" font-weight="600">108</tspan> commits in the past year</text>
+<text x="0" y="70" font-size="26" fill="#59636e">across <tspan fill="#1f2328" font-weight="600">13</tspan> repositories, <tspan fill="#1f2328" font-weight="600">8</tspan> of them private.</text>
+<clipPath id="bar"><rect x="0" y="112" width="820" height="8" rx="4.0"/></clipPath>
+<g clip-path="url(#bar)"><rect x="0.0" y="112" width="508.4" height="8" fill="#f1e05a"/><rect x="510.4" y="112" width="139.3" height="8" fill="#3178c6"/><rect x="651.7" y="112" width="120.4" height="8" fill="#3572A5"/><rect x="774.1" y="112" width="23.9" height="8" fill="#012456"/><rect x="800.0" y="112" width="20.0" height="8" fill="#d1d9e0"/></g>
+<circle cx="5.0" cy="149" r="5" fill="#f1e05a"/><text x="16.0" y="154" font-size="14" fill="#1f2328">JavaScript <tspan fill="#59636e">63%</tspan></text><circle cx="169.0" cy="149" r="5" fill="#3178c6"/><text x="180.0" y="154" font-size="14" fill="#1f2328">TypeScript <tspan fill="#59636e">17%</tspan></text><circle cx="333.0" cy="149" r="5" fill="#3572A5"/><text x="344.0" y="154" font-size="14" fill="#1f2328">Python <tspan fill="#59636e">15%</tspan></text><circle cx="497.0" cy="149" r="5" fill="#012456"/><text x="508.0" y="154" font-size="14" fill="#1f2328">PowerShell <tspan fill="#59636e">3%</tspan></text><circle cx="661.0" cy="149" r="5" fill="#d1d9e0"/><text x="672.0" y="154" font-size="14" fill="#1f2328">Other <tspan fill="#59636e">2%</tspan></text>
+</g>
+</svg>
